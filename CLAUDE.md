@@ -8,7 +8,7 @@ You (Claude) write the code. I'm a beginner in Python: explain code simply, one 
 
 ## Rules (follow every session)
 
-- **Public company data only (SEC EDGAR).** Never any employer data (TomTom, Kraft Heinz or any other).
+- **Public company data only (SEC EDGAR).** Never any employer data (my employer or any other).
 - **Always compare with simple FP&A baselines**, using rolling-origin forecasts:
   - *Same quarter last year* (seasonal naive): forecast for Q3 2024 = actual Q3 2023.
   - *Same quarter last year × last year's growth*: Q3 2023 × (latest four quarters ÷ the four quarters before them).

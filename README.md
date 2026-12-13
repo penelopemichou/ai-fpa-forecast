@@ -41,7 +41,7 @@ Short answer: next quarter, a simple smoothing model (ETS) beats the usual FP&A 
 
 **What I'd test next**
 - **Economic drivers for cyclical companies** (for example industrial production, purchasing-manager surveys, freight volumes), using only the data vintages known at each forecast date.
-- **A pretrained forecasting model** (a time-series foundation model), scored only on quarters after its training-data cutoff.
+- ~~**A pretrained forecasting model** (a time-series foundation model), scored only on quarters after its training-data cutoff.~~ **Done in [Project 3](#project-3-can-a-free-pretrained-model-beat-ets).**
 - **B4 that skips known shock years** (a post-hoc idea from Session 7), tested on new data.
 
 ## Project 3: Can a free pretrained model beat ETS?
